@@ -1,0 +1,19 @@
+{"version":1,"projects":{"profile":{"projectType":"application","root":"","sourceRoot":"src","architect":{
+"build":{"builder":"@angular/build:application","options":{"outputPath":"dist/profile","browser":"src/main.ts","index":"src/index.html","tsConfig":"tsconfig.json","styles":["src/styles.scss"],"assets":[{"glob":"**/*","input":"public"}]},
+"configurations":{"production":{"outputHashing":"all","budgets":[{"type":"initial","maximumWarning":"150kb","maximumError":"300kb"}]},"development":{"optimization":false,"sourceMap":true}},"defaultConfiguration":"production"},
+"serve": {
+  "builder": "@angular/build:dev-server",
+  "configurations": {
+    "development": {
+      "buildTarget": "profile:build:development"
+    }
+  },
+  "defaultConfiguration": "development"
+}
+}
+}
+},
+"cli": {
+"analytics": "78f1b10f-6f15-4f1a-b227-c31dee1796f8"
+}
+}
