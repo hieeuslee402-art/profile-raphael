@@ -1,0 +1,10 @@
+import { provideZonelessChangeDetection } from '@angular/core';
+import { bootstrapApplication } from '@angular/platform-browser';
+import { AppComponent } from './app/app.component';
+bootstrapApplication(AppComponent, { providers: [provideZonelessChangeDetection()] }).catch(console.error);
+const NAME = 'RAPHAEL';
+const typing = Array.from(NAME, (_, i) => NAME.slice(0, i + 1) + ' |');
+const shine = ['✦ RAPHAEL ✦', '✧ RAPHAEL ✧'];
+const frames = typing.concat(shine, shine, shine, typing.slice(0, -1).reverse());
+let frame = 0;
+setInterval(() => (document.title = frames[frame++ % frames.length]), 300);
